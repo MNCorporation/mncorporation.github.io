@@ -1,0 +1,39 @@
+/* ---------- the cord at the side: a tug turns day into night */
+#cord{position:fixed;z-index:39;top:0;right:calc(var(--gut)/2 - 27px);width:54px;padding:0 0 6px;border:0;background:none;cursor:grab;display:grid;justify-items:center;touch-action:none;opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s;--pull:0px;transform:translateY(var(--pull))}.ready #cord{opacity:1;visibility:visible;transition:opacity .9s .4s}#cord:active{cursor:grabbing}
+#cord i{width:2px;height:clamp(86px,12svh,116px);margin-top:-60px;padding-top:60px;box-sizing:content-box;background:linear-gradient(90deg,#8D6A2C,#F3DCA0 45%,#8D6A2C);box-shadow:0 0 5px rgb(9 11 16/.6)}
+#cord b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);background:radial-gradient(circle at 36% 28%,#2A2F3C,#0E1118 72%);box-shadow:0 6px 18px rgb(0 0 0/.5);transition:background .6s,border-color .3s,box-shadow .6s}#cord:hover b{border-color:#FBEBC2}
+#cord svg{width:24px;height:24px;fill:none;stroke:#FBE6B4;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}#cord .moon,#cord .sun{transform-origin:12px 12px;transition:opacity .5s,transform .9s var(--out)}#cord .sun{opacity:0;transform:rotate(-90deg) scale(.4)}.dark #cord .moon{opacity:0;transform:rotate(80deg) scale(.4)}.dark #cord .sun{opacity:1;transform:none}
+#cord span{margin-top:6px;font-size:13px;font-weight:600;line-height:1.2;color:#FFF1D2;text-shadow:0 1px 6px rgb(9 11 16/.95),0 0 2px rgb(9 11 16/.9)}
+.gated #cord{z-index:49}.menu #cord{visibility:hidden}
+@media(max-width:900px){#cord{right:6px}#cord i{height:clamp(56px,8.2svh,72px)}#cord b{width:40px;height:40px}#cord svg{width:21px;height:21px}#cord span{margin-top:4px;font-size:12px}}
+@media(max-width:700px){#cord span{display:none}#cord b{width:42px;height:42px}}
+@media(max-height:560px){#cord{right:6px}#cord i{height:58px}#cord b{width:38px;height:38px}#cord span{display:none}}
+#links .night{display:flex;align-items:center;min-height:44px;padding:0;border:0;background:none;text-align:left;font:500 16px/1.3 Montserrat,sans-serif;color:var(--champ);cursor:pointer}
+
+/* ---------- night. The lake itself changes in js/world.js; here is everything that lies on top of it */
+.dark{--night:#050810;--char:#0C1222;--ink:#EEF1F9;--soft:#BEC7DB;--champ:#EED49B;--line:rgb(168 186 226/.24);background:#050810}
+.dark #shade{background:linear-gradient(0deg,rgb(4 7 16/.90) 0,rgb(4 7 16/.72) 34%,rgb(4 7 16/0) 58%)}.dark.closing #shade{background:linear-gradient(90deg,rgb(4 7 16/.84) 0,rgb(4 7 16/.58) 34%,rgb(4 7 16/0) 66%)}.dark #veil{background:linear-gradient(rgb(4 7 16/.92),rgb(4 7 16/.58) 46%,transparent)}
+.dark #gate{background:radial-gradient(70% 55% at 50% 50%,rgb(4 7 16/.62),rgb(4 7 16/.30) 70%,rgb(4 7 16/.12))}
+.dark #nav ul,.dark #sound,.dark #menu{background:rgb(10 16 32/.74);box-shadow:inset 0 0 0 1px rgb(150 172 222/.22)}.dark.away #nav ul,.dark.away #sound{background:rgb(10 16 32/.94)}
+.dark .btn{background:rgb(8 13 28/.55);border-color:rgb(178 196 236/.55)}.dark .btn:hover{background:#A3121F;border-color:#A3121F;color:#fff}.dark .btn.solid{background:linear-gradient(#F6E3B6,#DDBB75);border-color:#EED49B;color:#141008}.dark .btn.solid:hover{background:#FFF1CC;color:#141008}
+.dark .hero p,.dark .say,.dark #steps p,.dark #wheel p{color:#DCE3F2}.dark #wheel .accent,.dark #steps .accent{color:#F1D9A2}
+.dark #dial::before{background:rgb(5 9 20/.82)}.dark .ask input{background:rgb(8 13 28/.8)}
+/* prints on midnight stock */
+.dark .card{color:#EEF1F9;background:#141B30 linear-gradient(118deg,#1E2742,#10162A);box-shadow:0 0 0 1px rgb(212 175 55/.38),0 34px 70px -10px rgb(0 0 0/.8)}.dark .card img{filter:brightness(.86)}.dark .foot span{color:#E2C27C}.dark .foot p{color:#C6CFE3}.dark .card:hover b{color:#F6DC9E}.dark .stamp{color:#FF6B70}
+/* the slips and the letter: light ink on dark paper */
+.dark #slips li{color:#EFE6CF;background-color:#1B233A;background-image:url(../assets/letter-night.webp);box-shadow:0 0 0 1px rgb(168 186 226/.16),0 26px 46px -8px rgb(0 0 0/.8)}.dark .blank{background:repeating-linear-gradient(transparent 0 30px,rgb(190 205 240/.20) 30px 31px)}.dark .blank p{color:#C3CCE0}.dark .by{color:#F6E9C8}
+.dark .sheet{background-image:url(../assets/letter-night.webp)}.dark .txt{color:#EFE6CF}.dark .seal{background:radial-gradient(circle at 38% 30%,#2B3452,#090D1A 70%)}
+@media(max-width:600px){.dark .sheet{background-image:url(../assets/letter-tall-night.webp)}}
+/* catalogue */
+.dark .rail button{color:#DDE4F4}.dark .rail [aria-selected=true]{color:#FBE0A0}.dark .tale::before{background:radial-gradient(closest-side,rgb(4 7 16/.76),rgb(4 7 16/.56) 55%,transparent)}.dark .turn{background:rgb(10 16 32/.72);border-color:rgb(178 196 236/.5)}.dark .turn:hover{background:var(--champ)}.dark .tag{background:rgb(10 16 32/.8)}.dark .wake{background:radial-gradient(closest-side,rgb(196 214 255/.36),rgb(196 214 255/.12) 55%,transparent)}
+.dark .chat{background:#0E1719;color:#E8F0EC}.dark .chat .top{background:#123A30}.dark .chat .me{background:#1C5743}.dark .chat .it{background:#223034}.dark .chat .wait i{background:#A9BBB4}.dark .chat .quick button{background:#16272A;color:#A9E3CC;box-shadow:inset 0 0 0 1.5px #4F9E83}.dark .chat .quick button.used{background:#A9E3CC;color:#0E1F1A}
+.dark .app{background:#121827;color:#E9EDF7}.dark .rooms .free{background:#1D4A35;color:#D2F2DD}.dark .rooms .full{background:#8E1A26;color:#fff}.dark .rooms .clean{background:#6B5116;color:#FFE9B4}.dark .stock li{border-color:#2A3350}.dark .stock .bar{background:#28314C}.dark .stock .bar i{background:#58B889}.dark .stock .low .bar i{background:#FF6B70}.dark .stock .low b,.dark .stock em{color:#FF8A8D}.dark .leads .cols>div{background:#1B2338}.dark .leads li{background:#2A3450}.dark .leads .cols>div:last-child li{background:#1D4A35}.dark .leads small{color:#B7C1D8}
+.dark .month li{background:#1D2539}.dark .month li:empty{background:none}.dark .month small{color:#B7C1D8}.dark .nine{background:#1B2338}
+.dark .dish.two{background:#1A1512;color:#F6E9D2}.dark .two header{border-color:rgb(246 233 210/.3)}.dark .two li{border-color:rgb(246 233 210/.16)}.dark .two .lang{box-shadow:inset 0 0 0 1.5px #E0A574}.dark .two .lang button{color:#F0C39C}.dark .two .lang [aria-pressed=true]{background:#E0A574;color:#241207}
+.dark .poll{background:#161D31;color:#EEF1F9}.dark .poll button{background:#2A3450}.dark .poll button:hover{background:#E8C98A;color:#1a1208}.dark .poll button.on{background:#B3202E}
+.dark .find{background:#0F1525;color:#EEF1F9}.dark .find .field{background:#1D2539}.dark .find .q::after{background:#EEF1F9}.dark .find li{background:#1A2236}.dark .find li u{background:#38436A}.dark .find li u.long{background:#2C3656}.dark .find li.me{background:#222C48}.dark .find .me b{color:#FFB0A8}.dark .find small{color:#BEC7DB}.dark .place p b{color:#7ED9A2}.dark .place .do span+span{background:#2A3450;color:#EEF1F9}
+/* helper and companion */
+.dark #askus,.dark #pick{background:#0D1426}.dark #askus:hover{background:#18213A}.dark #chat,.dark #panel{background:#0B1122;border-color:rgb(150 172 222/.4)}.dark #chat .it,.dark #chat .lang{background:#1A233C}.dark #chat .asks button{background:#212C49}.dark #chat form input{background:#060A15}.dark #birds button:hover{background:#18213A}.dark #birds [aria-checked=true]{background:#1D1930}.dark .sw i{background:#2A3450}
+.dark .bead,.dark .rail i{filter:hue-rotate(6deg) saturate(.8)}
+.dark.flat body{background:#050810 url(../assets/poster-night.jpg) center/cover fixed}.dark.flat :is(#about,#services,#work,#process,#sold,#reviews){background:rgb(4 7 16/.84)}.dark.flat .hero{background:rgb(4 7 16/.80)}
+.card,.foot :is(h3,span,p),#nav ul,#sound,#menu,.btn{transition:background-color 1s,color 1s,border-color .35s}

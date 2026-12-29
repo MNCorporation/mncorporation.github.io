@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MN Corporation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+<meta name="description" content="MN Corporation, Gwalior. Websites, ads, films, scan menus and software for people who have put their own name on the door.">
+<meta name="theme-color" content="#090B10">
+<link rel="icon" href="assets/mn-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/catalogue.css">
+<link rel="stylesheet" href="css/reviews.css">
+<link rel="stylesheet" href="css/helper.css">
+<link rel="stylesheet" href="css/night.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('mn-theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<div id="loader" role="status" aria-live="polite">
+  <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92"/><circle id="ring" cx="100" cy="100" r="92" pathLength="100"/></svg>
+  <p>MN Corporation</p>
+</div>
+
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gateLine" hidden><p id="gateLine"></p><div class="act"><button id="enter" class="btn solid" type="button"></button><button id="quiet" class="btn" type="button"></button></div></div>
+
+<canvas id="lake" aria-hidden="true"></canvas>
+<div id="shade" aria-hidden="true"></div>
+
+<div id="veil" aria-hidden="true"></div>
+<div id="curtain" aria-hidden="true"></div>
+<header id="nav">
+  <a href="#home" class="brand" aria-label="MN Corporation, home"><img src="assets/mn-logo.svg" alt="" width="58" height="60"></a>
+  <div id="reach"></div>
+  <button id="sound" type="button" aria-pressed="false" aria-label="Turn sound on"><i></i><i></i><i></i><i></i><span>Tap for sound</span></button>
+  <nav aria-label="Main"><ul id="links"></ul></nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="links"><span>Menu</span></button>
+</header>
+
+<main>
+  <section id="home">
+    <div class="stage">
+      <div class="hero">
+        <h1><span class="ln"><span>The world should know</span></span> <span class="fix" aria-hidden="true"><span class="ln"><span>your brand</span></span></span> <span class="sig">your name</span></h1>
+        <p>We’re MN Corporation, from Gwalior. We make websites, films, ads and software for people who’ve put their own name on the door.</p>
+        <div class="act"><a class="btn solid" href="#contact" data-perch=".84">Tell us about yours</a><a class="btn" href="#work">Open the catalogue</a></div>
+      </div>
+      <button id="skip" type="button">Skip to the site</button>
+      <p id="cue"><i></i><span>Scroll slowly</span></p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="stage">
+      <h2 id="lead"></h2>
+      <ol id="frames"></ol>
+      <i id="ledge" data-perch=".93" aria-hidden="true"></i>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="stage">
+      <div id="dial" aria-hidden="true">
+        <div class="pics"><canvas id="easel" width="64" height="64"></canvas></div>
+        <svg viewBox="-500 -500 1000 1000"><defs><path id="arc" d="M0 -458A458 458 0 1 1 -.1 -458"/></defs><g><text><textPath href="#arc" textLength="2860" lengthAdjust="spacing"></textPath></text><g id="ticks"></g></g></svg>
+        <i class="rim"></i><i class="rim in"></i>
+      </div>
+      <h2 id="craft"></h2>
+      <p class="say" id="craftLine"></p>
+      <ol id="wheel"></ol>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="hall"><div class="stage"><h2 id="gallery"></h2><p class="say" id="galleryLine"></p></div></div>
+    <div class="shelf"><div class="stage" id="shelf"></div></div>
+  </section>
+
+  <section id="process">
+    <div class="stage">
+      <h2 id="flightTitle"></h2>
+      <ol id="steps"></ol>
+      <svg id="thread" viewBox="0 0 600 40" aria-hidden="true"></svg>
+    </div>
+  </section>
+
+  <section id="sold">
+    <div class="head"><h2></h2><p class="accent"></p></div>
+    <ol id="prints"></ol>
+  </section>
+
+  <section id="reviews">
+    <div class="stage">
+      <div class="head"><h2></h2><p class="accent"></p></div>
+      <div id="line"><svg id="rope" aria-hidden="true"><path/><path/></svg><div id="bulbs" aria-hidden="true"></div><ul id="slips"></ul></div>
+      <canvas id="glitter" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <section id="letter" aria-label="A letter from us">
+    <div class="sheet" data-perch=".2"><div class="txt"></div><div class="seal"><img src="assets/mn-logo.svg" alt="" width="58" height="60" loading="lazy"></div></div>
+  </section>
+
+  <section id="contact">
+    <div class="stage">
+      <div class="hero">
+        <h2><span class="ln"><span>YOUR NEXT</span></span> <span class="ln"><span>BIG IDEA</span></span> <span class="ln"><span>STARTS HERE.</span></span></h2>
+        <p>Tell us what you’re building. Write it the way you’d say it out loud.</p>
+        <div class="act" id="channels"></div>
+      </div>
+    </div>
+    <footer><span>© <span id="yr"></span> <span id="rights"></span></span><span>Gwalior, Madhya Pradesh</span><span class="ways"><button id="credits" type="button"></button><a href="#home">Back to the lake</a></span></footer>
+  </section>
+</main>
+
+<canvas id="bird" aria-hidden="true"></canvas>
+
+<button id="cord" type="button" role="switch" aria-checked="false"><i></i><b><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.2A8.3 8.3 0 0 1 9.8 4 8.3 8.3 0 1 0 20 14.2Z"/><g class="sun"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.4 5.4l1.8 1.8M16.8 16.8l1.8 1.8M18.6 5.4l-1.8 1.8M7.2 16.8l-1.8 1.8"/></g></svg></b><span></span></button>
+<div id="helper"></div>
+<p id="tell"></p>
+<div id="companion">
+  <div id="panel" role="dialog" aria-labelledby="pt" hidden>
+    <h3 id="pt">Choose your companion</h3>
+    <div id="birds" role="radiogroup" aria-labelledby="pt"></div>
+    <label class="sw"><span>Companion in flight</span><input id="birdOn" type="checkbox" role="switch" checked><i></i></label>
+  </div>
+  <button id="pick" type="button" aria-expanded="false" aria-controls="panel" aria-label="Choose your companion bird"><img alt="" width="56" height="56"></button>
+</div>
+
+<noscript><style>#loader{display:none}#lake{display:none}body{background:#090B10 url(assets/poster.jpg) center/cover fixed}</style></noscript>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
